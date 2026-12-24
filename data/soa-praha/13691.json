@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13691",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13691",
+ "signature": "Vlkaneč 03",
+ "parish": "Vlkaneč",
+ "records": {
+  "N": "1820–1823"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1820,
+   "by": "bchts"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1823,
+   "by": "bchts"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bchts",
+   "date": "2026-12-24"
+  }
+ ],
+ "scans": 80
+}

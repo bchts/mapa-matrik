@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13692",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13692",
+ "signature": "Vlkaneč 02",
+ "parish": "Vlkaneč",
+ "records": {
+  "N": "1815"
+ },
+ "points": [
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1815,
+   "by": "bchts"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bchts",
+   "date": "2026-12-24"
+  }
+ ],
+ "scans": 103
+}

@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13693",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13693",
+ "signature": "Vlkaneč 01",
+ "parish": "Vlkaneč",
+ "records": {
+  "N": "1776–1784",
+  "O": "1778"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1776,
+   "by": "bchts"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1784,
+   "by": "bchts"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1778,
+   "by": "bchts"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bchts",
+   "date": "2026-12-24"
+  }
+ ],
+ "scans": 31
+}
