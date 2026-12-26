@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4010",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4010",
+ "signature": "Bohdaneč",
+ "parish": "Bohdaneč",
+ "records": {
+  "N": "1787–1797"
+ },
+ "points": [
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1797,
+   "year_to": 1799,
+   "page": "str. 193",
+   "place": "Hostkovice",
+   "by": "bchts"
+  },
+  {
+   "scan": 181,
+   "type": "N",
+   "year": 1787,
+   "year_to": 1788,
+   "page": "str. 227",
+   "place": "Hlohov",
+   "by": "bchts"
+  },
+  {
+   "scan": 231,
+   "type": "N",
+   "year": 1789,
+   "year_to": 1793,
+   "page": "str. 319",
+   "place": "Šlechtín",
+   "by": "bchts"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bchts",
+   "date": "2026-12-26"
+  }
+ ],
+ "scans": 297
+}

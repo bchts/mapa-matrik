@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13689",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13689",
+ "signature": "Vlkaneč",
+ "parish": "Vlkaneč",
+ "records": {
+  "Z": "1784–1839"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1787,
+   "page": "str. 1",
+   "place": "Kamenná Lhota",
+   "by": "bchts"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1809,
+   "year_to": 1811,
+   "page": "str. 7",
+   "place": "Kamenná Lhota",
+   "by": "bchts"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1812,
+   "year_to": 1816,
+   "page": "str. 8",
+   "place": "Kamenná Lhota",
+   "by": "bchts"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1828,
+   "year_to": 1834,
+   "page": "str. 11",
+   "place": "Kamenná Lhota",
+   "by": "bchts"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1814,
+   "year_to": 1816,
+   "page": "str. 33",
+   "place": "Nová Ves u Leštiny",
+   "by": "bchts"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1819,
+   "year_to": 1821,
+   "page": "str. 35",
+   "place": "Nová Ves u Leštiny",
+   "by": "bchts"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1824,
+   "year_to": 1828,
+   "page": "str. 37",
+   "place": "Nová Ves u Leštiny",
+   "by": "bchts"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1822,
+   "year_to": 1823,
+   "page": "str. 76",
+   "place": "Vlkaneč",
+   "by": "bchts"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1826,
+   "year_to": 1828,
+   "page": "str. 78",
+   "place": "Vlkaneč",
+   "by": "bchts"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1839,
+   "year_to": 1840,
+   "page": "str. 87",
+   "place": "Vlkaneč",
+   "by": "bchts"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bchts",
+   "date": "2026-12-26"
+  }
+ ],
+ "scans": 84
+}
