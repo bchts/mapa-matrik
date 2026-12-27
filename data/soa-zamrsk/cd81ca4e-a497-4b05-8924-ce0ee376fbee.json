@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "cd81ca4e-a497-4b05-8924-ce0ee376fbee",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/cd81ca4e-a497-4b05-8924-ce0ee376fbee",
+ "signature": "2486",
+ "parish": "Číhošť",
+ "records": {
+  "N": "1796–1823"
+ },
+ "points": [
+  {
+   "scan": 245,
+   "type": "N",
+   "year": 1801,
+   "by": "bchts"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bchts",
+   "date": "2026-12-27"
+  }
+ ],
+ "scans": 261
+}

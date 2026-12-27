@@ -7,16 +7,30 @@
  "signature": "2414",
  "parish": "Skuhrov",
  "records": {
-  "O": "1756"
+  "O": "1728–1762",
+  "N": "1728–1762",
+  "Z": "1728–1762"
  },
  "scans": 198,
  "points": [
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1746,
+   "by": "bchts"
+  },
   {
    "scan": 187,
    "type": "O",
    "year": 1756,
    "months": "XI",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 191,
+   "type": "O",
+   "year": 1758,
+   "by": "bchts"
   }
  ],
  "notes": [

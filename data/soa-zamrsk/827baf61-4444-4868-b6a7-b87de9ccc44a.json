@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "827baf61-4444-4868-b6a7-b87de9ccc44a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/827baf61-4444-4868-b6a7-b87de9ccc44a",
+ "signature": "2531",
+ "parish": "Ledeč nad Sázavou",
+ "records": {
+  "O": "1784–1834"
+ },
+ "points": [
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1784,
+   "by": "bchts"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bchts",
+   "date": "2026-12-27"
+  }
+ ],
+ "scans": 151
+}

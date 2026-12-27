@@ -7,16 +7,30 @@
  "signature": "2325",
  "parish": "Havlíčkův Brod",
  "records": {
-  "O": "1763"
+  "O": "1744–1776",
+  "N": "1744–1776",
+  "Z": "1744–1776"
  },
  "scans": 666,
  "points": [
+  {
+   "scan": 376,
+   "type": "N",
+   "year": 1775,
+   "by": "bchts"
+  },
   {
    "scan": 474,
    "type": "O",
    "year": 1763,
    "months": "XI",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 508,
+   "type": "O",
+   "year": 1773,
+   "by": "bchts"
   }
  ],
  "notes": [

@@ -29,6 +29,18 @@
    "months": "XII",
    "place": "Lučice",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1800,
+   "by": "bchts"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1810,
+   "by": "bchts"
   }
  ],
  "sources": [

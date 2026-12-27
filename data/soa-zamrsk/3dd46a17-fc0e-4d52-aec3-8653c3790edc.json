@@ -7,16 +7,71 @@
  "signature": "2420",
  "parish": "Skuhrov",
  "records": {
-  "Z": "1784–1829"
+  "Z": "1784–1829",
+  "iZ": "1784–1829"
  },
  "scans": 93,
  "points": [
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1823,
+   "by": "bchts"
+  },
   {
    "scan": 21,
    "type": "Z",
    "year": 1791,
    "months": "I",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1814,
+   "by": "bchts"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1825,
+   "by": "bchts"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1796,
+   "by": "bchts"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1801,
+   "by": "bchts"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1800,
+   "by": "bchts"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1802,
+   "by": "bchts"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1807,
+   "by": "bchts"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1806,
+   "by": "bchts"
   },
   {
    "scan": 72,
@@ -26,11 +81,23 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 73,
+   "type": "Z",
+   "year": 1817,
+   "by": "bchts"
+  },
+  {
    "scan": 74,
    "type": "Z",
    "year": 1821,
    "months": "III",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1828,
+   "by": "bchts"
   }
  ],
  "sources": [
@@ -38,5 +105,6 @@
    "by": "rudakvapil",
    "date": "2026-12-20"
   }
- ]
+ ],
+ "order": "mixed"
 }

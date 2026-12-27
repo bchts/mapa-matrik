@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "2c079f37-0a30-4459-beb9-d979d548c726",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/2c079f37-0a30-4459-beb9-d979d548c726",
+ "signature": "789",
+ "parish": "Uhelná Příbram",
+ "records": {
+  "Z": "1807–1841"
+ },
+ "points": [
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1839,
+   "by": "bchts"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1814,
+   "by": "bchts"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1819,
+   "by": "bchts"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1837,
+   "by": "bchts"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1812,
+   "by": "bchts"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1814,
+   "by": "bchts"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bchts",
+   "date": "2026-12-27"
+  }
+ ],
+ "scans": 92,
+ "order": "by_village"
+}

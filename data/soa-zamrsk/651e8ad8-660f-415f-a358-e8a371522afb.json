@@ -41,11 +41,119 @@
  "scans": 104,
  "points": [
   {
+   "scan": 6,
+   "type": "O",
+   "year": 1772,
+   "by": "bchts"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1773,
+   "by": "bchts"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1774,
+   "by": "bchts"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1777,
+   "by": "bchts"
+  },
+  {
    "scan": 11,
    "type": "O",
    "year": 1778,
    "months": "IX",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1780,
+   "by": "bchts"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1787,
+   "by": "bchts"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1790,
+   "by": "bchts"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1814,
+   "by": "bchts"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1814,
+   "by": "bchts"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1797,
+   "by": "bchts"
+  },
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1811,
+   "by": "bchts"
+  },
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1834,
+   "by": "bchts"
+  },
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1832,
+   "by": "bchts"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1800,
+   "by": "bchts"
+  },
+  {
+   "scan": 91,
+   "type": "O",
+   "year": 1823,
+   "by": "bchts"
+  },
+  {
+   "scan": 97,
+   "type": "O",
+   "year": 1786,
+   "by": "bchts"
+  },
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1794,
+   "by": "bchts"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1812,
+   "by": "bchts"
   }
  ],
  "sources": [

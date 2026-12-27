@@ -33,6 +33,114 @@
  "order": "by_village",
  "points": [
   {
+   "scan": 11,
+   "type": "Z",
+   "year": 1856,
+   "by": "bchts"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1847,
+   "by": "bchts"
+  },
+  {
+   "scan": 213,
+   "type": "Z",
+   "year": 1879,
+   "by": "bchts"
+  },
+  {
+   "scan": 214,
+   "type": "Z",
+   "year": 1887,
+   "by": "bchts"
+  },
+  {
+   "scan": 217,
+   "type": "Z",
+   "year": 1901,
+   "by": "bchts"
+  },
+  {
+   "scan": 229,
+   "type": "Z",
+   "year": 1848,
+   "by": "bchts"
+  },
+  {
+   "scan": 230,
+   "type": "Z",
+   "year": 1850,
+   "by": "bchts"
+  },
+  {
+   "scan": 233,
+   "type": "Z",
+   "year": 1857,
+   "by": "bchts"
+  },
+  {
+   "scan": 235,
+   "type": "Z",
+   "year": 1860,
+   "by": "bchts"
+  },
+  {
+   "scan": 236,
+   "type": "Z",
+   "year": 1862,
+   "by": "bchts"
+  },
+  {
+   "scan": 237,
+   "type": "Z",
+   "year": 1864,
+   "by": "bchts"
+  },
+  {
+   "scan": 245,
+   "type": "Z",
+   "year": 1873,
+   "by": "bchts"
+  },
+  {
+   "scan": 249,
+   "type": "Z",
+   "year": 1879,
+   "by": "bchts"
+  },
+  {
+   "scan": 251,
+   "type": "Z",
+   "year": 1883,
+   "by": "bchts"
+  },
+  {
+   "scan": 252,
+   "type": "Z",
+   "year": 1885,
+   "by": "bchts"
+  },
+  {
+   "scan": 257,
+   "type": "Z",
+   "year": 1893,
+   "by": "bchts"
+  },
+  {
+   "scan": 258,
+   "type": "Z",
+   "year": 1896,
+   "by": "bchts"
+  },
+  {
+   "scan": 276,
+   "type": "Z",
+   "year": 1849,
+   "by": "bchts"
+  },
+  {
    "scan": 277,
    "type": "Z",
    "year": 1850,
@@ -41,12 +149,60 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 280,
+   "type": "Z",
+   "year": 1857,
+   "by": "bchts"
+  },
+  {
+   "scan": 280,
+   "type": "Z",
+   "year": 1858,
+   "by": "bchts"
+  },
+  {
+   "scan": 281,
+   "type": "Z",
+   "year": 1859,
+   "by": "bchts"
+  },
+  {
+   "scan": 281,
+   "type": "Z",
+   "year": 1860,
+   "by": "bchts"
+  },
+  {
    "scan": 283,
    "type": "Z",
    "year": 1863,
    "months": "V",
    "place": "Zboží",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 286,
+   "type": "Z",
+   "year": 1866,
+   "by": "bchts"
+  },
+  {
+   "scan": 296,
+   "type": "Z",
+   "year": 1877,
+   "by": "bchts"
+  },
+  {
+   "scan": 304,
+   "type": "Z",
+   "year": 1887,
+   "by": "bchts"
+  },
+  {
+   "scan": 316,
+   "type": "Z",
+   "year": 1906,
+   "by": "bchts"
   }
  ],
  "sources": [

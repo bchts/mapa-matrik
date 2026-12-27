@@ -36,16 +36,203 @@
   "Nová Ves u Leštiny": 105899
  },
  "records": {
-  "Z": "1771–1835"
+  "Z": "1771–1835",
+  "iZ": "1771–1835"
  },
  "scans": 123,
  "points": [
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1772,
+   "by": "bchts"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1773,
+   "by": "bchts"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1776,
+   "by": "bchts"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1776,
+   "by": "bchts"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1777,
+   "by": "bchts"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1778,
+   "by": "bchts"
+  },
   {
    "scan": 22,
    "type": "Z",
    "year": 1780,
    "months": "VIII",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1781,
+   "by": "bchts"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1783,
+   "by": "bchts"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1785,
+   "by": "bchts"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1787,
+   "by": "bchts"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1793,
+   "by": "bchts"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1796,
+   "by": "bchts"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1798,
+   "by": "bchts"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1801,
+   "by": "bchts"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1816,
+   "by": "bchts"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1809,
+   "by": "bchts"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1814,
+   "by": "bchts"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1791,
+   "by": "bchts"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1794,
+   "by": "bchts"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1808,
+   "by": "bchts"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1823,
+   "by": "bchts"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1826,
+   "by": "bchts"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1834,
+   "by": "bchts"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1821,
+   "by": "bchts"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1832,
+   "by": "bchts"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1786,
+   "by": "bchts"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1798,
+   "by": "bchts"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1803,
+   "by": "bchts"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1810,
+   "by": "bchts"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1819,
+   "by": "bchts"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1818,
+   "by": "bchts"
   }
  ],
  "sources": [
@@ -53,5 +240,6 @@
    "by": "RadekSourek",
    "date": "2026-12-26"
   }
- ]
+ ],
+ "order": "mixed"
 }

@@ -17,7 +17,7 @@
  },
  "records": {
   "N": "1729–1758",
-  "O": "1737–1758",
+  "O": "1729–1758",
   "Z": "1729–1758"
  },
  "scans": 267,
@@ -40,12 +40,24 @@
    "by": "VitZak"
   },
   {
+   "scan": 167,
+   "type": "N",
+   "year": 1756,
+   "by": "bchts"
+  },
+  {
    "scan": 181,
    "type": "O",
    "year": 1738,
    "months": "I–II",
    "page": "5–6",
    "by": "VitZak"
+  },
+  {
+   "scan": 220,
+   "type": "O",
+   "year": 1755,
+   "by": "bchts"
   },
   {
    "scan": 228,

@@ -25,6 +25,12 @@
  "scans": 218,
  "points": [
   {
+   "scan": 6,
+   "type": "O",
+   "year": 1800,
+   "by": "bchts"
+  },
+  {
    "scan": 22,
    "type": "O",
    "year": 1793,
@@ -87,5 +93,6 @@
    "by": "RadekSourek",
    "date": "2026-12-26"
   }
- ]
+ ],
+ "order": "by_village"
 }

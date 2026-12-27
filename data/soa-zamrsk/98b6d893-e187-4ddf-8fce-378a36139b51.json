@@ -7,10 +7,42 @@
  "signature": "2319",
  "parish": "Česká Bělá",
  "records": {
-  "O": "1754–1783"
+  "O": "1732–1783",
+  "N": "1732–1783",
+  "Z": "1732–1783"
  },
  "scans": 234,
  "points": [
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1737,
+   "by": "bchts"
+  },
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1739,
+   "by": "bchts"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1739,
+   "by": "bchts"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1752,
+   "by": "bchts"
+  },
+  {
+   "scan": 197,
+   "type": "O",
+   "year": 1754,
+   "by": "bchts"
+  },
   {
    "scan": 199,
    "type": "O",
@@ -19,11 +51,41 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 205,
+   "type": "O",
+   "year": 1757,
+   "by": "bchts"
+  },
+  {
+   "scan": 210,
+   "type": "O",
+   "year": 1761,
+   "by": "bchts"
+  },
+  {
+   "scan": 216,
+   "type": "O",
+   "year": 1768,
+   "by": "bchts"
+  },
+  {
+   "scan": 221,
+   "type": "O",
+   "year": 1771,
+   "by": "bchts"
+  },
+  {
    "scan": 222,
    "type": "O",
    "year": 1773,
    "months": "II",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 228,
+   "type": "O",
+   "year": 1782,
+   "by": "bchts"
   },
   {
    "scan": 229,

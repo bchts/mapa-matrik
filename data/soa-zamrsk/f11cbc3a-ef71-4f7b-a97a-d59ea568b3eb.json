@@ -1,0 +1,113 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "f11cbc3a-ef71-4f7b-a97a-d59ea568b3eb",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/f11cbc3a-ef71-4f7b-a97a-d59ea568b3eb",
+ "signature": "2551",
+ "parish": "Sázavka",
+ "records": {
+  "Z": "1803–1846",
+  "iZ": "1803–1846"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1806,
+   "by": "bchts"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1808,
+   "by": "bchts"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1810,
+   "by": "bchts"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1814,
+   "by": "bchts"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1817,
+   "by": "bchts"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1826,
+   "by": "bchts"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1844,
+   "by": "bchts"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1830,
+   "by": "bchts"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1839,
+   "by": "bchts"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1843,
+   "by": "bchts"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1839,
+   "by": "bchts"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1846,
+   "by": "bchts"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1830,
+   "by": "bchts"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1835,
+   "by": "bchts"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1845,
+   "by": "bchts"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bchts",
+   "date": "2026-12-27"
+  }
+ ],
+ "scans": 90,
+ "order": "by_village"
+}

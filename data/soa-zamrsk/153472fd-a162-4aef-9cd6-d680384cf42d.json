@@ -65,6 +65,12 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 35,
+   "type": "O",
+   "year": 1753,
+   "by": "bchts"
+  },
+  {
    "scan": 52,
    "type": "O",
    "year": 1758,
@@ -72,11 +78,29 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 53,
+   "type": "O",
+   "year": 1759,
+   "by": "bchts"
+  },
+  {
+   "scan": 76,
+   "type": "O",
+   "year": 1764,
+   "by": "bchts"
+  },
+  {
    "scan": 91,
    "type": "O",
    "year": 1767,
    "months": "XI",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1774,
+   "by": "bchts"
   },
   {
    "scan": 126,

@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "cc3f672e-638a-4a50-a98e-177bf1eeb346",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/cc3f672e-638a-4a50-a98e-177bf1eeb346",
+ "signature": "5898",
+ "parish": "Svatý Kříž",
+ "records": {
+  "O": "1784–1904"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1816,
+   "by": "bchts"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1844,
+   "by": "bchts"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bchts",
+   "date": "2026-12-27"
+  }
+ ],
+ "scans": 46
+}

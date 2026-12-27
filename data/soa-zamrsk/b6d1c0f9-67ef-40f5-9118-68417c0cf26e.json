@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "b6d1c0f9-67ef-40f5-9118-68417c0cf26e",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/b6d1c0f9-67ef-40f5-9118-68417c0cf26e",
+ "signature": "790",
+ "parish": "Vilémov",
+ "records": {
+  "N": "1680–1706",
+  "Z": "1680–1706",
+  "O": "1680–1706"
+ },
+ "points": [
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1704,
+   "by": "bchts"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1704,
+   "by": "bchts"
+  },
+  {
+   "scan": 144,
+   "type": "O",
+   "year": 1695,
+   "by": "bchts"
+  },
+  {
+   "scan": 181,
+   "type": "Z",
+   "year": 1702,
+   "by": "bchts"
+  },
+  {
+   "scan": 182,
+   "type": "Z",
+   "year": 1703,
+   "by": "bchts"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bchts",
+   "date": "2026-12-27"
+  }
+ ],
+ "scans": 182
+}

@@ -44,11 +44,77 @@
  },
  "points": [
   {
+   "scan": 80,
+   "type": "N",
+   "year": 1731,
+   "by": "bchts"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1733,
+   "by": "bchts"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1735,
+   "by": "bchts"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1738,
+   "by": "bchts"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1738,
+   "by": "bchts"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1740,
+   "by": "bchts"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1741,
+   "by": "bchts"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1741,
+   "by": "bchts"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1743,
+   "by": "bchts"
+  },
+  {
    "scan": 116,
    "type": "N",
    "year": 1743,
    "months": "VI",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1744,
+   "by": "bchts"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1750,
+   "by": "bchts"
   },
   {
    "scan": 154,
@@ -58,11 +124,71 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 164,
+   "type": "N",
+   "year": 1752,
+   "by": "bchts"
+  },
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1753,
+   "by": "bchts"
+  },
+  {
+   "scan": 171,
+   "type": "N",
+   "year": 1753,
+   "by": "bchts"
+  },
+  {
+   "scan": 182,
+   "type": "N",
+   "year": 1756,
+   "by": "bchts"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1759,
+   "by": "bchts"
+  },
+  {
+   "scan": 197,
+   "type": "N",
+   "year": 1760,
+   "by": "bchts"
+  },
+  {
+   "scan": 217,
+   "type": "N",
+   "year": 1764,
+   "by": "bchts"
+  },
+  {
+   "scan": 240,
+   "type": "N",
+   "year": 1767,
+   "by": "bchts"
+  },
+  {
+   "scan": 243,
+   "type": "N",
+   "year": 1768,
+   "by": "bchts"
+  },
+  {
    "scan": 246,
    "type": "N",
    "year": 1769,
    "months": "I",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 252,
+   "type": "N",
+   "year": 1769,
+   "by": "bchts"
   },
   {
    "scan": 255,
@@ -72,11 +198,161 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 284,
+   "type": "O",
+   "year": 1721,
+   "by": "bchts"
+  },
+  {
+   "scan": 286,
+   "type": "O",
+   "year": 1724,
+   "by": "bchts"
+  },
+  {
+   "scan": 286,
+   "type": "O",
+   "year": 1723,
+   "by": "bchts"
+  },
+  {
+   "scan": 287,
+   "type": "O",
+   "year": 1725,
+   "by": "bchts"
+  },
+  {
+   "scan": 289,
+   "type": "O",
+   "year": 1728,
+   "by": "bchts"
+  },
+  {
+   "scan": 294,
+   "type": "O",
+   "year": 1732,
+   "by": "bchts"
+  },
+  {
+   "scan": 303,
+   "type": "O",
+   "year": 1741,
+   "by": "bchts"
+  },
+  {
+   "scan": 315,
+   "type": "O",
+   "year": 1750,
+   "by": "bchts"
+  },
+  {
+   "scan": 323,
+   "type": "O",
+   "year": 1753,
+   "by": "bchts"
+  },
+  {
+   "scan": 329,
+   "type": "O",
+   "year": 1758,
+   "by": "bchts"
+  },
+  {
+   "scan": 333,
+   "type": "O",
+   "year": 1760,
+   "by": "bchts"
+  },
+  {
+   "scan": 342,
+   "type": "O",
+   "year": 1765,
+   "by": "bchts"
+  },
+  {
+   "scan": 344,
+   "type": "O",
+   "year": 1765,
+   "by": "bchts"
+  },
+  {
+   "scan": 345,
+   "type": "O",
+   "year": 1766,
+   "by": "bchts"
+  },
+  {
    "scan": 349,
    "type": "O",
    "year": 1768,
    "months": "I",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 404,
+   "type": "Z",
+   "year": 1742,
+   "by": "bchts"
+  },
+  {
+   "scan": 422,
+   "type": "Z",
+   "year": 1750,
+   "by": "bchts"
+  },
+  {
+   "scan": 437,
+   "type": "Z",
+   "year": 1755,
+   "by": "bchts"
+  },
+  {
+   "scan": 452,
+   "type": "Z",
+   "year": 1759,
+   "by": "bchts"
+  },
+  {
+   "scan": 458,
+   "type": "Z",
+   "year": 1761,
+   "by": "bchts"
+  },
+  {
+   "scan": 459,
+   "type": "Z",
+   "year": 1762,
+   "by": "bchts"
+  },
+  {
+   "scan": 474,
+   "type": "Z",
+   "year": 1767,
+   "by": "bchts"
+  },
+  {
+   "scan": 475,
+   "type": "Z",
+   "year": 1767,
+   "by": "bchts"
+  },
+  {
+   "scan": 479,
+   "type": "Z",
+   "year": 1769,
+   "by": "bchts"
+  },
+  {
+   "scan": 480,
+   "type": "Z",
+   "year": 1769,
+   "by": "bchts"
+  },
+  {
+   "scan": 482,
+   "type": "Z",
+   "year": 1769,
+   "by": "bchts"
   },
   {
    "scan": 484,

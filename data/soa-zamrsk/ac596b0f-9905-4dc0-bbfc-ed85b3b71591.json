@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "ac596b0f-9905-4dc0-bbfc-ed85b3b71591",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ac596b0f-9905-4dc0-bbfc-ed85b3b71591",
+ "signature": "3048",
+ "parish": "Sázavka",
+ "records": {
+  "O": "1851–1885"
+ },
+ "points": [
+  {
+   "scan": 197,
+   "type": "O",
+   "year": 1865,
+   "by": "bchts"
+  },
+  {
+   "scan": 199,
+   "type": "O",
+   "year": 1866,
+   "by": "bchts"
+  },
+  {
+   "scan": 203,
+   "type": "O",
+   "year": 1870,
+   "by": "bchts"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bchts",
+   "date": "2026-12-27"
+  }
+ ],
+ "scans": 212
+}

@@ -24,12 +24,36 @@
  "order": "by_village",
  "points": [
   {
+   "scan": 12,
+   "type": "Z",
+   "year": 1791,
+   "by": "bchts"
+  },
+  {
    "scan": 57,
    "type": "Z",
    "year": 1787,
    "months": "III",
    "place": "Příseka",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1791,
+   "by": "bchts"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1793,
+   "by": "bchts"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1804,
+   "by": "bchts"
   }
  ],
  "sources": [

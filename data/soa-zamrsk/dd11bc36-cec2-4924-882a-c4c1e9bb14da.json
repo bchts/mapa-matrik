@@ -33,12 +33,30 @@
  "order": "by_village",
  "points": [
   {
+   "scan": 198,
+   "type": "N",
+   "year": 1853,
+   "by": "bchts"
+  },
+  {
    "scan": 228,
    "type": "N",
    "year": 1854,
    "months": "I",
    "place": "Zboží",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 250,
+   "type": "N",
+   "year": 1847,
+   "by": "bchts"
+  },
+  {
+   "scan": 254,
+   "type": "N",
+   "year": 1850,
+   "by": "bchts"
   }
  ],
  "sources": [

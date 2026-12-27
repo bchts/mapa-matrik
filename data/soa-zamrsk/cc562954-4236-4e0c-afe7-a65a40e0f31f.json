@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "cc562954-4236-4e0c-afe7-a65a40e0f31f",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/cc562954-4236-4e0c-afe7-a65a40e0f31f",
+ "signature": "2419",
+ "parish": "Skuhrov",
+ "records": {
+  "O": "1830–1873"
+ },
+ "points": [
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1841,
+   "by": "bchts"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bchts",
+   "date": "2026-12-27"
+  }
+ ],
+ "scans": 95
+}

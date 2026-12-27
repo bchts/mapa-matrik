@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "8c74648f-83e5-409e-ad9c-2c4050fda7d5",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/8c74648f-83e5-409e-ad9c-2c4050fda7d5",
+ "signature": "5984",
+ "parish": "Chotěboř",
+ "records": {
+  "Z": "1832–1913"
+ },
+ "points": [
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1832,
+   "by": "bchts"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1835,
+   "by": "bchts"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1845,
+   "by": "bchts"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1849,
+   "by": "bchts"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1853,
+   "by": "bchts"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1867,
+   "by": "bchts"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bchts",
+   "date": "2026-12-27"
+  }
+ ],
+ "scans": 121
+}

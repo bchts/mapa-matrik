@@ -29,12 +29,54 @@
  "order": "by_village",
  "points": [
   {
+   "scan": 34,
+   "type": "N",
+   "year": 1818,
+   "by": "bchts"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1819,
+   "by": "bchts"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1845,
+   "by": "bchts"
+  },
+  {
+   "scan": 193,
+   "type": "N",
+   "year": 1827,
+   "by": "bchts"
+  },
+  {
    "scan": 212,
    "type": "N",
    "year": 1812,
    "months": "V",
    "place": "Zboží",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 238,
+   "type": "N",
+   "year": 1842,
+   "by": "bchts"
+  },
+  {
+   "scan": 265,
+   "type": "N",
+   "year": 1839,
+   "by": "bchts"
+  },
+  {
+   "scan": 270,
+   "type": "N",
+   "year": 1844,
+   "by": "bchts"
   }
  ],
  "sources": [

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "145f1a3e-121d-4895-9796-14f512934be5",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/145f1a3e-121d-4895-9796-14f512934be5",
+ "signature": "56",
+ "parish": "Golčův Jeníkov",
+ "records": {
+  "Z": "1794–1821"
+ },
+ "points": [
+  {
+   "scan": 146,
+   "type": "Z",
+   "year": 1800,
+   "by": "bchts"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bchts",
+   "date": "2026-12-27"
+  }
+ ],
+ "scans": 174
+}

@@ -23,6 +23,12 @@
  "order": "by_village",
  "points": [
   {
+   "scan": 70,
+   "type": "O",
+   "year": 1787,
+   "by": "bchts"
+  },
+  {
    "scan": 90,
    "type": "O",
    "year": 1799,

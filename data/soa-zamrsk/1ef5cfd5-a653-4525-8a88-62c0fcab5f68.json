@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "1ef5cfd5-a653-4525-8a88-62c0fcab5f68",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/1ef5cfd5-a653-4525-8a88-62c0fcab5f68",
+ "signature": "5889",
+ "parish": "Habry",
+ "records": {
+  "O": "1843–1920"
+ },
+ "points": [
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1850,
+   "by": "bchts"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bchts",
+   "date": "2026-12-27"
+  }
+ ],
+ "scans": 239
+}

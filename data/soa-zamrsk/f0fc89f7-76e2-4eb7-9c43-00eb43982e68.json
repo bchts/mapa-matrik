@@ -12,6 +12,66 @@
  "scans": 278,
  "points": [
   {
+   "scan": 17,
+   "type": "Z",
+   "year": 1758,
+   "by": "bchts"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1765,
+   "by": "bchts"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1767,
+   "by": "bchts"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1771,
+   "by": "bchts"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1772,
+   "by": "bchts"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1779,
+   "by": "bchts"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1780,
+   "by": "bchts"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1783,
+   "by": "bchts"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1783,
+   "by": "bchts"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1787,
+   "by": "bchts"
+  },
+  {
    "scan": 69,
    "type": "Z",
    "year": 1791,
@@ -31,6 +91,18 @@
    "year": 1795,
    "months": "IV",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1819,
+   "by": "bchts"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1821,
+   "by": "bchts"
   }
  ],
  "sources": [

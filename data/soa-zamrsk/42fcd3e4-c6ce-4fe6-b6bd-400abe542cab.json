@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "42fcd3e4-c6ce-4fe6-b6bd-400abe542cab",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/42fcd3e4-c6ce-4fe6-b6bd-400abe542cab",
+ "signature": "2318",
+ "parish": "Česká Bělá",
+ "records": {
+  "N": "1690–1731",
+  "Z": "1690–1731",
+  "O": "1690–1731"
+ },
+ "points": [
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1730,
+   "by": "bchts"
+  },
+  {
+   "scan": 194,
+   "type": "O",
+   "year": 1730,
+   "by": "bchts"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bchts",
+   "date": "2026-12-27"
+  }
+ ],
+ "scans": 236
+}

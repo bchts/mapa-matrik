@@ -56,11 +56,23 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 55,
+   "type": "N",
+   "year": 1705,
+   "by": "bchts"
+  },
+  {
    "scan": 61,
    "type": "N",
    "year": 1707,
    "months": "III",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1707,
+   "by": "bchts"
   },
   {
    "scan": 72,
@@ -98,6 +110,12 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 107,
+   "type": "N",
+   "year": 1723,
+   "by": "bchts"
+  },
+  {
    "scan": 118,
    "type": "N",
    "year": 1727,
@@ -119,6 +137,12 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 130,
+   "type": "N",
+   "year": 1731,
+   "by": "bchts"
+  },
+  {
    "scan": 135,
    "type": "N",
    "year": 1732,
@@ -131,6 +155,18 @@
    "year": 1733,
    "page": "262–263",
    "by": "mikerCZ"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1733,
+   "by": "bchts"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1736,
+   "by": "bchts"
   },
   {
    "scan": 159,
@@ -225,6 +261,12 @@
    "year_to": 1725,
    "page": "60–61",
    "by": "mikerCZ"
+  },
+  {
+   "scan": 248,
+   "type": "O",
+   "year": 1732,
+   "by": "bchts"
   },
   {
    "scan": 251,

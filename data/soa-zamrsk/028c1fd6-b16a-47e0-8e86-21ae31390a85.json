@@ -7,7 +7,8 @@
  "signature": "2545",
  "parish": "Sázavka",
  "records": {
-  "N": "1771–1830"
+  "N": "1771–1830",
+  "iN": "1771–1830"
  },
  "scans": 236,
  "places": [
@@ -41,6 +42,18 @@
  },
  "points": [
   {
+   "scan": 11,
+   "type": "N",
+   "year": 1771,
+   "by": "bchts"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1773,
+   "by": "bchts"
+  },
+  {
    "scan": 24,
    "type": "N",
    "year": 1775,
@@ -48,11 +61,107 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 25,
+   "type": "N",
+   "year": 1776,
+   "by": "bchts"
+  },
+  {
    "scan": 30,
    "type": "N",
    "year": 1778,
    "months": "IV",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1783,
+   "by": "bchts"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1794,
+   "by": "bchts"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1795,
+   "by": "bchts"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1801,
+   "by": "bchts"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1790,
+   "by": "bchts"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1801,
+   "by": "bchts"
+  },
+  {
+   "scan": 172,
+   "type": "N",
+   "year": 1810,
+   "by": "bchts"
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1795,
+   "by": "bchts"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1803,
+   "by": "bchts"
+  },
+  {
+   "scan": 198,
+   "type": "N",
+   "year": 1789,
+   "by": "bchts"
+  },
+  {
+   "scan": 198,
+   "type": "N",
+   "year": 1788,
+   "by": "bchts"
+  },
+  {
+   "scan": 198,
+   "type": "N",
+   "year": 1787,
+   "by": "bchts"
+  },
+  {
+   "scan": 210,
+   "type": "N",
+   "year": 1813,
+   "by": "bchts"
+  },
+  {
+   "scan": 210,
+   "type": "N",
+   "year": 1814,
+   "by": "bchts"
+  },
+  {
+   "scan": 211,
+   "type": "N",
+   "year": 1815,
+   "by": "bchts"
   }
  ],
  "sources": [
@@ -60,5 +169,6 @@
    "by": "RadekSourek",
    "date": "2026-12-26"
   }
- ]
+ ],
+ "order": "mixed"
 }

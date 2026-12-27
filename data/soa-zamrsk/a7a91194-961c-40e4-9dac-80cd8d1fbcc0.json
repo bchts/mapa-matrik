@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a7a91194-961c-40e4-9dac-80cd8d1fbcc0",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a7a91194-961c-40e4-9dac-80cd8d1fbcc0",
+ "signature": "2577",
+ "parish": "Světlá nad Sázavou",
+ "records": {
+  "Z": "1806–1874"
+ },
+ "points": [
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1813,
+   "by": "bchts"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bchts",
+   "date": "2026-12-27"
+  }
+ ],
+ "scans": 104
+}
